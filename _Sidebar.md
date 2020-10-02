@@ -1,2 +1,2 @@
-[1.1]: http://i.imgur.com/tXSoThF.png (twitter icon with padding)
 [@AstroSonic_](https://twitter.com/AstroSonic_)
+[Discord - Astro Sonic](https://discord.com/invite/rBBGb3V)
