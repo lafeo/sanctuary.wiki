@@ -1,0 +1,1 @@
+![](https://github.com/astrosonic/sanctuary/blob/master/pictures/cleanimg.png)
