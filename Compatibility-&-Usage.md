@@ -54,7 +54,7 @@ Options:
 ```shell script
 (venv) $ python3 servchat.py -s 6969 -c 9696 -4
 ```
-![](pictures/servpics.png)
+![](https://github.com/astrosonic/sanctuary/blob/master/pictures/servpics.png)
 - Open another terminal in the same directory of the cloned repository and activate the virtual environment there too.
 ```shell script
 $ source venv/bin/activate
@@ -78,7 +78,7 @@ Options:
 ```shell script
 (venv) $ python3 chatroom.py -c 9696 -4
 ```
-![](pictures/sockpics.png)
+![](https://github.com/astrosonic/sanctuary/blob/master/pictures/sockpics.png)
 - Keep in mind that the IP version must be the same for both the chatroom and websockets servers. For instance - If you want your chatroom to function on IPv6 - provide `-6` suffix to both of the servers.
 - Also note that the arguments for the chatroom server (that is after `-s` suffix and `-c` suffix) must be different as the port numbers that you provide for chatroom and websocket servers would otherwise conflict.
 - The argument for the websockets server (the one after `-c` suffix) should be the same as that argument for the chatroom server (the one after `-c` suffix).
