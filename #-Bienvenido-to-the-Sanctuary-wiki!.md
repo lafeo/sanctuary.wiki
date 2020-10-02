@@ -1,4 +1,4 @@
-# Bienvenido to the Sanctuary wiki!
+# Home
 
 ## Introduction
 Sanctuary is a secure synchronous lightweight chatroom with zero logging and total transience.
